@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Joyeux Noël</title>
+<style>
+*{box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#ff8c00;max-width:480px;margin:0 auto;padding:12px}
+h1{background:#e9eef5;color:#ff4d94;text-align:center;padding:20px;border-radius:14px;font-size:24px}
+.texte,label{display:block;background:#ff4d94;padding:14px;margin:0 0 10px;border-radius:12px;line-height:1.5}
+label{font-weight:bold}
+textarea{width:100%;margin-top:8px;padding:10px;border:1px solid #c1121f;border-radius:8px;font-size:16px}
+button{width:100%;background:#ffc107;border:0;border-radius:20px;padding:14px;font-size:16px;font-weight:bold}
+</style>
+</head>
+<body>
+<h1>🎄 Joyeux Noël à tous 🎄</h1>
+
+<!-- ✏️ ÉCRIVEZ VOTRE TEXTE ICI -->
+<div class="texte">🎄🎅 JOYEUX NOËL À TOUS ! ❤️
+
+En cette belle fête de Noël, je souhaite à chacun et chacune d'entre vous beaucoup de bonheur, d'amour, de paix et surtout une excellente santé. Que la magie de Noël remplisse vos maisons de joie, vos cœurs d'espoir et vos vies de bénédictions.
+
+Que cette fête soit un moment de partage, de pardon, de retrouvailles et d'amour avec nos familles, nos amis et toutes les personnes qui nous sont chères.
+
+Que Dieu veille sur chacun de nous et nous accorde encore de nombreuses années de bonheur. Profitez pleinement de ces beaux moments avec ceux que vous aimez.
+
+Joyeux Noël à tous et que la paix du Seigneur soit avec vous ! 🎄❤️🙏</div>
+
+<form name="noel" method="POST" data-netlify="true">
+<input type="hidden" name="form-name" value="noel">
+<label>Votre nom<textarea name="nom" rows="1"></textarea></label>
+<label>🎄 Comment se passe votre réveillon de Noël ?<textarea name="reveillon"></textarea></label>
+<label>❤️ Avec qui passez-vous cette belle fête ?<textarea name="avec_qui"></textarea></label>
+<label>🎁 Quel est votre plus beau souhait pour ce Noël ?<textarea name="souhait"></textarea></label>
+<label>🙏 Quel est le cadeau que vous demandez à Dieu pour cette nouvelle année ?<textarea name="cadeau_dieu"></textarea></label>
+<label>🎄 Si vous pouvez faire un vœu aujourd'hui lequel serait-il ?<textarea name="cadeaux"></textarea></label>
+<label>❤️ Quelqu'un vous manque t-il particulièrement en cette fête de Noël ?<textarea name="manque"></textarea></label>
+<label>😃 Quel est votre plus beau sourvenir de Noël ?<textarea name="sourvenir"></textarea></label> 
+<label>🎁 Préférez-vous recevoire des cadeaux ou en offrir ?<textarea name="cadeaux"></textarea></label>
+  <button type="submit">Envoyer mes réponses</button>
+</form>
+</body>
+</html>
